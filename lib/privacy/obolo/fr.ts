@@ -36,14 +36,16 @@ export const policy: OboloPrivacyPolicy = {
       heading: "Importation d’e-mails et de fichiers",
       blocks: [
         { kind: "p", runs: [
-          "Lorsque vous lancez une analyse de vos e-mails, Obolo se connecte à votre fournisseur de messagerie via IMAP, en lecture seule. La configuration du compte peut utiliser le DNS pour trouver votre serveur de messagerie. Si vous choisissez de mémoriser un compte, Obolo conserve ses identifiants de connexion dans le Trousseau de ce Mac. Vous pouvez supprimer un compte dans ",
+          "Lorsque vous lancez une analyse de vos e-mails sur Mac ou iPhone, Obolo se connecte à votre fournisseur de messagerie via IMAP, en lecture seule. La configuration du compte peut utiliser le DNS pour trouver votre serveur de messagerie. Si vous choisissez de mémoriser un compte, Obolo conserve ses identifiants de connexion dans le Trousseau de cet appareil. Sur Mac, vous pouvez supprimer un compte dans ",
           { kind: "strong", text: "Settings → Data" },
+          ". Sur iPhone, vous pouvez le supprimer sur l’écran ",
+          { kind: "strong", text: "Import" },
           ".",
         ] },
         { kind: "p", runs: [
-          "Obolo analyse les messages, les PDF, les relevés et les captures d’écran sur votre Mac, à l’aide d’Apple Intelligence lorsque cette fonctionnalité est disponible. L’app conserve localement les résultats de la dernière analyse. Ceux-ci peuvent comprendre des informations sur l’expéditeur et le compte, les objets des messages, de courts extraits, des dates, des montants et des noms de fichiers. Obolo n’inclut dans les résultats ni les messages complets ni les documents d’origine. ",
+          "Obolo analyse les messages, les PDF, les relevés et les captures d’écran sur l’appareil où vous les importez, à l’aide d’Apple Intelligence lorsque cette fonctionnalité est disponible. L’app conserve les résultats de la dernière analyse sur cet appareil. Ceux-ci peuvent comprendre des informations sur l’expéditeur et le compte, les objets des messages, de courts extraits, des dates, des montants et des noms de fichiers. Obolo n’inclut dans les résultats ni les messages complets ni les documents d’origine. Sur Mac, ",
           { kind: "strong", text: "Settings → Data → Last scan → Clear" },
-          " supprime les résultats enregistrés. Les abonnements que vous avez déjà ajoutés restent dans votre bibliothèque.",
+          " supprime les résultats enregistrés. Sur iPhone, une nouvelle analyse des e-mails remplace les résultats précédents des e-mails, et la suppression de l’app efface tous les résultats enregistrés. Lorsque les résultats sont effacés ou remplacés, les abonnements que vous avez déjà ajoutés sont conservés.",
         ] },
       ],
     },

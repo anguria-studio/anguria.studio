@@ -36,14 +36,16 @@ export const policy: OboloPrivacyPolicy = {
       heading: "Email and file import",
       blocks: [
         { kind: "p", runs: [
-          "When you start an email scan, Obolo connects to your mail provider over read-only IMAP. Account setup may use DNS to find your mail server. If you choose to remember an account, Obolo stores its sign-in details in this Mac’s Keychain. Remove an account in ",
+          "When you start an email scan on Mac or iPhone, Obolo connects to your mail provider over read-only IMAP. Account setup may use DNS to find your mail server. If you choose to remember an account, Obolo stores its sign-in details in the Keychain on that device. On Mac, remove an account in ",
           { kind: "strong", text: "Settings → Data" },
-          ".",
+          ". On iPhone, remove it on the ",
+          { kind: "strong", text: "Import" },
+          " screen.",
         ] },
         { kind: "p", runs: [
-          "Obolo analyzes messages, PDFs, statements and screenshots on your Mac, using Apple Intelligence when available. It keeps the last scan’s results locally. These can include sender and account details, message subjects, short excerpts, dates, amounts and filenames. Obolo leaves full messages and source documents out of the results. ",
+          "Obolo analyzes messages, PDFs, statements and screenshots on the device where you import them, using Apple Intelligence when available. It keeps the last scan’s results on that device. These can include sender and account details, message subjects, short excerpts, dates, amounts and filenames. Obolo leaves full messages and source documents out of the results. On Mac, ",
           { kind: "strong", text: "Settings → Data → Last scan → Clear" },
-          " removes the saved results. Subscriptions you have already added stay in your library.",
+          " removes the saved results. On iPhone, a new email scan replaces the previous email results, and deleting the app removes all saved results. Clearing or replacing results keeps the subscriptions you have already added.",
         ] },
       ],
     },

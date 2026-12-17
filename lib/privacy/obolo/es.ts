@@ -36,14 +36,16 @@ export const policy: OboloPrivacyPolicy = {
       heading: "Importación de correos y archivos",
       blocks: [
         { kind: "p", runs: [
-          "Cuando inicias un análisis del correo, Obolo se conecta a tu proveedor de correo mediante IMAP en modo de solo lectura. La configuración de la cuenta puede usar el DNS para encontrar tu servidor de correo. Si eliges recordar una cuenta, Obolo guarda sus datos de inicio de sesión en el Llavero de este Mac. Puedes eliminar una cuenta en ",
+          "Cuando inicias un análisis del correo en el Mac o el iPhone, Obolo se conecta a tu proveedor de correo mediante IMAP en modo de solo lectura. La configuración de la cuenta puede usar el DNS para encontrar tu servidor de correo. Si eliges recordar una cuenta, Obolo guarda sus datos de inicio de sesión en el Llavero de ese dispositivo. En el Mac, puedes eliminar una cuenta en ",
           { kind: "strong", text: "Settings → Data" },
+          ". En el iPhone, puedes eliminarla en la pantalla ",
+          { kind: "strong", text: "Import" },
           ".",
         ] },
         { kind: "p", runs: [
-          "Obolo analiza mensajes, archivos PDF, extractos y capturas de pantalla en tu Mac, con Apple Intelligence cuando está disponible. Guarda localmente los resultados del último análisis. Pueden incluir datos del remitente y de la cuenta, asuntos de los mensajes, fragmentos breves, fechas, importes y nombres de archivo. Obolo no incluye en los resultados los mensajes completos ni los documentos de origen. ",
+          "Obolo analiza mensajes, archivos PDF, extractos y capturas de pantalla en el dispositivo donde los importas, con Apple Intelligence cuando está disponible. Guarda los resultados del último análisis en ese dispositivo. Pueden incluir datos del remitente y de la cuenta, asuntos de los mensajes, fragmentos breves, fechas, importes y nombres de archivo. Obolo no incluye en los resultados los mensajes completos ni los documentos de origen. En el Mac, ",
           { kind: "strong", text: "Settings → Data → Last scan → Clear" },
-          " elimina los resultados guardados. Las suscripciones que ya hayas añadido se conservan en tu biblioteca.",
+          " elimina los resultados guardados. En el iPhone, un nuevo análisis del correo sustituye los resultados anteriores del correo y eliminar la app borra todos los resultados guardados. Al borrar o sustituir los resultados, se conservan las suscripciones que ya hayas añadido.",
         ] },
       ],
     },

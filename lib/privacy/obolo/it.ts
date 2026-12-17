@@ -36,14 +36,16 @@ export const policy: OboloPrivacyPolicy = {
       heading: "Importazione da email e file",
       blocks: [
         { kind: "p", runs: [
-          "Quando avvii una scansione delle email, Obolo si collega al tuo fornitore di posta tramite IMAP in sola lettura. La configurazione dell’account può usare il DNS per trovare il server di posta. Se scegli di memorizzare un account, Obolo ne conserva i dati di accesso nel Portachiavi di questo Mac. Puoi rimuovere un account in ",
+          "Quando avvii una scansione delle email su Mac o iPhone, Obolo si collega al tuo fornitore di posta tramite IMAP in sola lettura. La configurazione dell’account può usare il DNS per trovare il server di posta. Se scegli di memorizzare un account, Obolo ne conserva i dati di accesso nel Portachiavi di quel dispositivo. Su Mac puoi rimuovere un account in ",
           { kind: "strong", text: "Settings → Data" },
+          ". Su iPhone puoi rimuoverlo nella schermata ",
+          { kind: "strong", text: "Import" },
           ".",
         ] },
         { kind: "p", runs: [
-          "Obolo analizza messaggi, PDF, estratti conto e screenshot sul tuo Mac, usando Apple Intelligence quando è disponibile. Conserva in locale i risultati dell’ultima scansione. Questi possono includere dettagli sul mittente e sull’account, oggetti dei messaggi, brevi estratti, date, importi e nomi dei file. Obolo non include nei risultati i messaggi completi né i documenti di origine. ",
+          "Obolo analizza messaggi, PDF, estratti conto e screenshot sul dispositivo su cui li importi, usando Apple Intelligence quando è disponibile. Conserva su quel dispositivo i risultati dell’ultima scansione. Questi possono includere dettagli sul mittente e sull’account, oggetti dei messaggi, brevi estratti, date, importi e nomi dei file. Obolo non include nei risultati i messaggi completi né i documenti di origine. Su Mac, ",
           { kind: "strong", text: "Settings → Data → Last scan → Clear" },
-          " rimuove i risultati salvati. Gli abbonamenti che hai già aggiunto restano nella tua libreria.",
+          " rimuove i risultati salvati. Su iPhone, una nuova scansione delle email sostituisce i risultati precedenti delle email e l’eliminazione dell’app rimuove tutti i risultati salvati. Quando i risultati vengono rimossi o sostituiti, gli abbonamenti che hai già aggiunto restano.",
         ] },
       ],
     },
