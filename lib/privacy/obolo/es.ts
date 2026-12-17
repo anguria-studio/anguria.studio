@@ -2,9 +2,9 @@ import type { OboloPrivacyPolicy } from "../obolo-policy";
 
 export const policy: OboloPrivacyPolicy = {
   title: "Política de privacidad de Obolo",
-  description: "Cómo guarda Obolo los datos de tus suscripciones, usa la sincronización opcional con iCloud y el calendario y solicita logotipos, tipos de cambio y actualizaciones.",
+  description: "Cómo guarda Obolo tus datos en el Mac y el iPhone, lee los correos y archivos que importas, usa la sincronización opcional con iCloud y solicita logotipos y tipos de cambio.",
   intro: [
-    "Obolo es una app de Anguria Studio para gestionar suscripciones en macOS. Tu biblioteca se crea en tu Mac. Obolo no requiere una cuenta de Obolo ni envía datos de análisis o informes de fallos a Anguria Studio. Anguria Studio no usa los datos de Obolo para publicidad ni seguimiento y no los vende.",
+    "Obolo es una app de Anguria Studio para gestionar suscripciones en el Mac y el iPhone. Tu biblioteca se crea en tu dispositivo. Obolo no requiere una cuenta de Obolo ni envía datos de análisis o informes de fallos a Anguria Studio. Anguria Studio no usa los datos de Obolo para publicidad ni seguimiento y no los vende.",
   ],
   sections: {
     "on-your-mac": {
@@ -32,14 +32,39 @@ export const policy: OboloPrivacyPolicy = {
         ] },
       ],
     },
+    "email-and-file-import": {
+      heading: "Importación de correos y archivos",
+      blocks: [
+        { kind: "p", runs: [
+          "Cuando inicias un análisis del correo en el Mac o el iPhone, Obolo se conecta a tu proveedor de correo mediante IMAP en modo de solo lectura. La configuración de la cuenta puede usar el DNS para encontrar tu servidor de correo. Si eliges recordar una cuenta, Obolo guarda sus datos de inicio de sesión en el Llavero de ese dispositivo. En el Mac, puedes eliminar una cuenta en ",
+          { kind: "strong", text: "Settings → Data" },
+          ". En el iPhone, puedes eliminarla en la pantalla ",
+          { kind: "strong", text: "Import" },
+          ".",
+        ] },
+        { kind: "p", runs: [
+          "Obolo analiza mensajes, archivos PDF, extractos y capturas de pantalla en el dispositivo donde los importas, con Apple Intelligence cuando está disponible. Guarda los resultados del último análisis en ese dispositivo. Pueden incluir datos del remitente y de la cuenta, asuntos de los mensajes, fragmentos breves, fechas, importes y nombres de archivo. Obolo no incluye en los resultados los mensajes completos ni los documentos de origen. En el Mac, ",
+          { kind: "strong", text: "Settings → Data → Last scan → Clear" },
+          " elimina los resultados guardados. En el iPhone, un nuevo análisis del correo sustituye los resultados anteriores del correo y eliminar la app borra todos los resultados guardados. Al borrar o sustituir los resultados, se conservan las suscripciones que ya hayas añadido.",
+        ] },
+      ],
+    },
     "icloud-sync": {
       heading: "Sincronización opcional con iCloud",
       blocks: [
         { kind: "p", runs: [
           { kind: "strong", text: "Sync with iCloud" },
-          " está desactivada inicialmente en cada Mac. Actívala en ",
+          " está desactivada inicialmente en cada dispositivo. Selecciona ",
+          { kind: "strong", text: "Turn on" },
+          " en la pantalla Home vacía o usa ",
           { kind: "strong", text: "Settings → Data" },
-          " para sincronizar tu biblioteca entre los Mac que usen la misma cuenta de Apple. Antes de la primera fusión de datos, Obolo crea una copia de seguridad local.",
+          " en el Mac o ",
+          { kind: "strong", text: "Settings → Sync with iCloud" },
+          " en el iPhone. La sincronización usa la misma cuenta de Apple en cada dispositivo. Antes de la primera fusión de datos, Obolo crea una copia de seguridad local. Si ambas bibliotecas contienen suscripciones, Obolo muestra los cambios propuestos. Selecciona ",
+          { kind: "strong", text: "Continue" },
+          " para aplicarlos o ",
+          { kind: "strong", text: "Cancel" },
+          " para desactivar la sincronización en este dispositivo.",
         ] },
         "Obolo usa CloudKit de Apple para guardar estos datos en tu base de datos privada de iCloud:",
         { kind: "ul", items: [
@@ -48,14 +73,16 @@ export const policy: OboloPrivacyPolicy = {
           "Tipos de cambio introducidos manualmente, moneda base y antelación predeterminada de los recordatorios",
         ] },
         { kind: "p", runs: [
-          "Obolo también usa un identificador de la cuenta de iCloud en tu Mac para detectar cambios de cuenta. La sincronización de Obolo con iCloud no incluye la apariencia, los ajustes de inicio, la hora de las notificaciones, el calendario elegido, los tipos de cambio automáticos, las variantes oscuras de los logotipos ni los archivos de copia de seguridad. Anguria Studio no puede ver los registros de tu base de datos privada. Apple gestiona el almacenamiento de iCloud de acuerdo con su ",
+          "Obolo también usa un identificador de la cuenta de iCloud en tu dispositivo para detectar cambios de cuenta. La sincronización de Obolo con iCloud no incluye la apariencia, los ajustes de inicio, la hora de las notificaciones, el calendario elegido, el ajuste ",
+          { kind: "strong", text: "Fetch logos" },
+          ", los tipos de cambio automáticos, las variantes oscuras de los logotipos ni los archivos de copia de seguridad. Anguria Studio no puede ver los registros de tu base de datos privada. Apple gestiona el almacenamiento de iCloud de acuerdo con su ",
           { kind: "link", text: "política de privacidad", href: "https://www.apple.com/legal/privacy/" },
           ".",
         ] },
         { kind: "p", runs: [
           "Al desactivar ",
           { kind: "strong", text: "Sync with iCloud" },
-          ", Obolo deja de sincronizarse en ese Mac. Tu biblioteca local y los registros que ya estén en iCloud se conservan. Los demás Mac con la sincronización activada pueden seguir sincronizándose. Si vuelves a activarla, Obolo puede combinar los registros conservados en iCloud con tu biblioteca local.",
+          ", Obolo deja de sincronizarse en ese dispositivo. Tu biblioteca local y los registros que ya estén en iCloud se conservan. Los demás dispositivos con la sincronización activada pueden seguir sincronizándose. Si vuelves a activarla, Obolo puede combinar los registros conservados en iCloud con tu biblioteca local.",
         ] },
       ],
     },
@@ -63,21 +90,52 @@ export const policy: OboloPrivacyPolicy = {
       heading: "Solicitudes de logotipos y tipos de cambio",
       blocks: [
         { kind: "p", runs: [
-          { kind: "strong", text: "Iconos de sitios web en ambas ediciones." },
-          " Obolo parte de la página de inicio del dominio indicado en el campo Website de la suscripción. Si ese campo está vacío, usa el nombre de host del enlace de gestión. Sigue las redirecciones, busca enlaces a iconos en la página y prueba rutas habituales como ",
+          { kind: "strong", text: "Iconos de sitios web." },
+          " Obolo parte de la página de inicio del dominio indicado en el campo Website de la suscripción. En el Mac, si ese campo está vacío, usa el nombre de host del enlace de gestión. Sigue las redirecciones, busca enlaces a iconos en la página y prueba rutas habituales como ",
           { kind: "code", text: "/favicon.ico" },
-          ". El sitio web puede dirigir a Obolo a otro host, como su red de distribución de contenidos. Esos hosts pueden ver tu dirección IP, la dirección solicitada y las cabeceras estándar de la solicitud. Obolo envía las solicitudes directamente desde tu Mac y sin cookies. Anguria Studio no recibe ninguna copia de tus solicitudes de iconos. Obolo lee la página y los archivos de iconos sin ejecutar los scripts del sitio.",
+          ". El sitio web puede dirigir a Obolo a otro host, como su red de distribución de contenidos. Esos hosts pueden ver tu dirección IP, la dirección solicitada y las cabeceras estándar de la solicitud. Obolo envía las solicitudes directamente desde tu dispositivo y sin cookies. Anguria Studio no recibe ninguna copia de tus solicitudes de iconos. Obolo lee la página y los archivos de iconos sin ejecutar los scripts del sitio.",
         ] },
         { kind: "p", runs: [
-          "Obolo puede obtener un logotipo al guardar una suscripción en modo logotipo, usar ",
+          { kind: "strong", text: "Obtención de logotipos." },
+          " Obolo solo solicita logotipos cuando ",
+          { kind: "strong", text: "Fetch logos from websites" },
+          " está activada. La encontrarás en ",
+          { kind: "strong", text: "Settings → General" },
+          " en el Mac o en ",
+          { kind: "strong", text: "Settings → Import & export" },
+          " en el iPhone. En la edición del Mac App Store y en las bibliotecas nuevas del iPhone, este ajuste está desactivado inicialmente. En las bibliotecas del iPhone que ya contienen suscripciones y en las ediciones de GitHub y Homebrew, está activado inicialmente. También puedes permitir las solicitudes de logotipos en la pantalla Home vacía o en el selector de icono de una suscripción. Al activarlo, Obolo obtiene los logotipos que faltan en toda tu biblioteca. El ajuste se aplica a un solo dispositivo y no se incluye en la sincronización con iCloud ni en las copias de seguridad en JSON. Al desactivarlo, ese dispositivo deja de enviar nuevas solicitudes de logotipos, incluidas las del catálogo y la importación. Las solicitudes ya enviadas pueden completarse. Los logotipos ya descargados se conservan y las suscripciones sin logotipo muestran su inicial.",
+        ] },
+        { kind: "p", runs: [
+          { kind: "strong", text: "Iconos del catálogo." },
+          " En el iPhone y en la edición directa para Mac de GitHub o Homebrew, abrir New Subscription o Import puede iniciar en segundo plano la descarga de los logotipos del catálogo público de servicios, aunque canceles. La lista no depende de tu correo, tus archivos ni tu biblioteca. En el iPhone, ",
+          { kind: "strong", text: "Fetch logos from websites" },
+          " controla estas descargas. La edición directa para Mac también tiene una opción independiente, ",
+          { kind: "strong", text: "Settings → General → Prefetch catalog logos" },
+          ". La edición del Mac App Store no realiza estas descargas.",
+        ] },
+        { kind: "p", runs: [
+          { kind: "strong", text: "Resultados de la importación." },
+          " En el iPhone, cuando ",
+          { kind: "strong", text: "Fetch logos from websites" },
+          " está activada, Import puede contactar con los sitios web de los comercios sugeridos y de los proveedores de correo antes de que añadas una suscripción. Estas solicitudes pueden revelar qué servicios aparecieron en un análisis. Para evitarlas en el iPhone, desactiva ",
+          { kind: "strong", text: "Fetch logos from websites" },
+          " antes de abrir Import. La edición directa para Mac tiene una opción independiente, ",
+          { kind: "strong", text: "Settings → General → Fetch logos for import results" },
+          ", desactivada inicialmente. Si la búsqueda con Google está activada en esa edición, también se aplica a las solicitudes del catálogo y la importación. En Import, la edición del Mac App Store usa los logotipos guardados en caché. En el iPhone, Obolo nunca recurre a Google.",
+        ] },
+        { kind: "p", runs: [
+          { kind: "strong", text: "Iconos de la biblioteca." },
+          " Cuando ",
+          { kind: "strong", text: "Fetch logos" },
+          " está activada, Obolo puede obtener un logotipo al guardar una suscripción en modo logotipo fuera de Import, usar ",
           { kind: "strong", text: "Fetch logos" },
           " o dejar seleccionada la opción ",
           { kind: "strong", text: "Fetch logos after import" },
-          ". Si el logotipo ya existe o acaba de sincronizarse, Obolo también puede buscar una variante oscura en el sitio. Un nombre de host puede incluir un subdominio específico de tu organización. Los sitios que reciben estas solicitudes aplican sus propias políticas de privacidad y pueden conservar registros del servidor. Para evitar solicitudes de iconos para una suscripción, deja vacíos el campo del sitio web y el enlace de gestión.",
+          " en las importaciones de CSV. Si el logotipo ya existe o acaba de sincronizarse, Obolo también puede buscar una variante oscura en el sitio. Un nombre de host puede incluir un subdominio específico de tu organización. Los sitios que reciben estas solicitudes aplican sus propias políticas de privacidad y pueden conservar registros del servidor. Para evitar búsquedas basadas en una suscripción, deja vacíos el campo del sitio web y el enlace de gestión, y mantén desactivadas las búsquedas automáticas durante la importación.",
         ] },
         { kind: "p", runs: [
           { kind: "strong", text: "Búsqueda de iconos con Google en la edición de descarga directa." },
-          " Si el icono del sitio no existe o es pequeño, la edición de descarga directa también puede enviar a Google el dominio del servicio y el tamaño de icono solicitado. Google recibe los datos habituales de conexión, incluida tu dirección IP. Esta opción de búsqueda alternativa está activada de forma predeterminada. Desactívala en ",
+          " Si el icono del sitio no existe o es pequeño, la edición de descarga directa también puede enviar a Google el dominio del servicio y el tamaño de icono solicitado. Google recibe los datos habituales de conexión, incluida tu dirección IP. Esta opción de búsqueda alternativa está activada de forma predeterminada. Puedes cambiarla incluso cuando la obtención de logotipos está desactivada. Desactívala en ",
           { kind: "strong", text: "Settings → General → Look up missing logos with Google" },
           " para usar solo los iconos de los sitios web. La edición del Mac App Store usa la búsqueda en sitios web descrita anteriormente y no recurre a Google. ",
           { kind: "link", text: "Política de privacidad de Google", href: "https://policies.google.com/privacy" },

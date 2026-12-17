@@ -1,9 +1,10 @@
 import type { Locale } from "../i18n";
 import type { PrivacyPolicy } from "./paguro-policy";
 
-export const oboloPrivacyUpdated = "2026-11-27";
+export const oboloPrivacyUpdated = "2026-12-17";
 export const oboloPrivacySections = [
   "on-your-mac",
+  "email-and-file-import",
   "icloud-sync",
   "network-requests",
   "retention-and-deletion",
